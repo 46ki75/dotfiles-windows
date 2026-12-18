@@ -1,0 +1,7 @@
+{{ if ne .chezmoi.os "windows" }}
+**
+{{ end }}
+
+**/Thumbs.db
+**/desktop.ini
+AppData/Local/nvim/LICENSE

@@ -1,0 +1,8 @@
+[font]
+normal = [
+  { family = "DM Mono", style = "Light" },
+  "Symbols Nerd Font Mono",
+  "Zen Kaku Gothic New",
+]
+size = 13.0
+hinting = "none"
